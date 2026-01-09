@@ -1,0 +1,15 @@
+[project]
+name = "socket-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[all]>=0.117.1",
+    "joblib>=1.5.2",
+    "mediapipe>=0.10.21",
+    "openai>=1.109.1",
+    "python-dotenv>=1.1.1",
+    "websocket>=0.2.1",
+    "xgboost>=3.0.5",
+]
